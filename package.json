@@ -1,0 +1,39 @@
+{
+  "name": "planning-poker",
+  "version": "1.0.0",
+  "description": "A planning poker website used for sprint planning",
+  "main": "server.js",
+  "scripts": {
+    "dev": "concurrently \"nodemon server.js\" \"vite\"",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "NODE_ENV=production node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ezr0/planning-poker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ezr0/planning-poker/issues"
+  },
+  "homepage": "https://github.com/ezr0/planning-poker#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.3.1",
+    "socket.io": "^4.8.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.4",
+    "concurrently": "^9.2.1",
+    "nodemon": "^3.1.14",
+    "socket.io-client": "^4.8.3",
+    "vite": "^7.3.1",
+    "vue": "^3.5.30",
+    "vue-router": "^5.0.3"
+  }
+}

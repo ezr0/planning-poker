@@ -1,0 +1,49 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --green-dark: #1a4731;
+  --green-mid: #2d6a4f;
+  --green-felt: #40916c;
+  --green-light: #52b788;
+  --gold: #f4a261;
+  --gold-light: #ffd166;
+  --card-bg: #fff;
+  --card-back: #2c3e7a;
+  --card-border: #ccc;
+  --text-dark: #1a1a2e;
+  --text-light: #f8f9fa;
+  --shadow: rgba(0,0,0,0.35);
+  --radius: 10px;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: #0f2417;
+  color: var(--text-light);
+  min-height: 100vh;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+input {
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+a {
+  color: var(--gold-light);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
